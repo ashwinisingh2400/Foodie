@@ -39,7 +39,9 @@ capstone project/
 - **Tablet (600px - 992px):** 2-column card layouts and wrapped navigation.
 - **Mobile (<= 600px):** Single-column stacked layout for cards and forms.
 
-## How to Run Locally
+## How to Run
 
 1. Download or clone this repository to your computer.
 2. Double-click `index.html` to open it in any modern web browser (Chrome, Edge, Firefox).
+3. https://foodie-rosy-theta.vercel.app/ or visit this site
+
