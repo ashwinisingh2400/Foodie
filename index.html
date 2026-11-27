@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Online Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3.0">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="brand-group">
+        <a href="#" class="brand-logo">🍔 Foodie</a>
+        <div class="location-picker">
+          <span>📍 Deliver to:</span>
+          <strong>Central City ▾</strong>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline">Login</button>
+        <button type="button" class="btn btn-primary">Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">⚡ 30-Min Delivery</span>
+          <h1 class="hero-title">Delicious food, delivered to you</h1>
+          <p class="hero-subtitle">Order from your favorite restaurants and get hot meals delivered right to your door.</p>
+          
+          <form class="hero-search-form" action="#restaurants">
+            <input type="text" placeholder="Enter your location..." required>
+            <select>
+              <option value="all">All Categories</option>
+              <option value="pizza">Pizza</option>
+              <option value="burger">Burgers</option>
+              <option value="biryani">Biryani</option>
+              <option value="sushi">Sushi</option>
+              <option value="dessert">Desserts</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>5,000+</strong>
+              <span>Restaurants</span>
+            </div>
+            <div class="stat-item">
+              <strong>30 Mins</strong>
+              <span>Avg Delivery</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.8 ★</strong>
+              <span>Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="images/hero-food.jpg" alt="Delicious Food Platter" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">Explore food items by category</p>
+
+        <div class="categories-grid">
+          <div class="category-card">
+            <img src="images/cat-pizza.jpg" alt="Pizza" class="category-img">
+            <h3 class="category-name">🍕 Pizza</h3>
+            <span class="category-count">120+ Options</span>
+          </div>
+          <div class="category-card">
+            <img src="images/cat-burger.jpg" alt="Burger" class="category-img">
+            <h3 class="category-name">🍔 Burgers</h3>
+            <span class="category-count">85+ Options</span>
+          </div>
+          <div class="category-card">
+            <img src="images/cat-sushi.jpg" alt="Sushi" class="category-img">
+            <h3 class="category-name">🍣 Sushi</h3>
+            <span class="category-count">45+ Options</span>
+          </div>
+          <div class="category-card">
+            <img src="images/cat-biryani.jpg" alt="Biryani" class="category-img">
+            <h3 class="category-name">🍲 Biryani</h3>
+            <span class="category-count">90+ Options</span>
+          </div>
+          <div class="category-card">
+            <img src="images/cat-noodles.jpg" alt="Noodles" class="category-img">
+            <h3 class="category-name">🍜 Noodles</h3>
+            <span class="category-count">60+ Options</span>
+          </div>
+          <div class="category-card">
+            <img src="images/cat-dessert.jpg" alt="Dessert" class="category-img">
+            <h3 class="category-name">🧁 Desserts</h3>
+            <span class="category-count">75+ Options</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="filters-bar">
+      <div class="container filter-chips">
+        <strong>Filters:</strong>
+        <button class="chip active" type="button">All</button>
+        <button class="chip" type="button">Under 30 Mins</button>
+        <button class="chip" type="button">Rating 4.5+</button>
+        <button class="chip" type="button">Offers</button>
+        <button class="chip" type="button">Pure Veg</button>
+        <button class="chip" type="button">Under $15</button>
+      </div>
+    </aside>
+
+    <section class="section" id="offers">
+      <div class="container">
+        <h2 class="section-title">Promo Offers</h2>
+        <p class="section-subtitle">Save more with special discount deals</p>
+
+        <div class="promo-grid">
+          <div class="promo-card promo-1">
+            <span>First Order</span>
+            <h3>Get 30% OFF on your first order!</h3>
+            <p>Use code: FOODIE30</p>
+            <button type="button" class="btn btn-sm btn-outline" style="background:#fff; color:#ff4b3a;">Claim Deal</button>
+          </div>
+          <div class="promo-card promo-2">
+            <span>Free Delivery</span>
+            <h3>Free delivery on orders above $20</h3>
+            <p>Automatic discount applied at checkout</p>
+            <button type="button" class="btn btn-sm btn-outline" style="background:#fff; color:#0284c7;">Order Now</button>
+          </div>
+          <div class="promo-card promo-3">
+            <span>Special Deal</span>
+            <h3>Buy 1 Get 1 Free on Burgers every Friday</h3>
+            <p>Available at all partner stores</p>
+            <button type="button" class="btn btn-sm btn-outline" style="background:#fff; color:#f59e0b;">View Offers</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured" style="background: #ffffff;">
+      <div class="container">
+        <h2 class="section-title">Featured Restaurants</h2>
+        <p class="section-subtitle">Top popular places in your area</p>
+
+        <div class="horizontal-slider">
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-1.jpg" alt="Pizza Palace">
+              <span class="card-badge">20% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Pizza Palace</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="card-cuisine">Italian • Woodfired Pizza</p>
+              <div class="card-meta">
+                <span>⏱️ 25 mins</span>
+                <span>📍 1.5 km</span>
+                <span>$$</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-2.jpg" alt="Burger Hub">
+              <span class="card-badge">BOGO</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Burger Hub</h3>
+                <span class="rating">★ 4.6</span>
+              </div>
+              <p class="card-cuisine">American • Burgers & Shakes</p>
+              <div class="card-meta">
+                <span>⏱️ 20 mins</span>
+                <span>📍 2.1 km</span>
+                <span>$</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-3.jpg" alt="Sushi World">
+              <span class="card-badge">Popular</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Sushi World</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Japanese • Fresh Sushi</p>
+              <div class="card-meta">
+                <span>⏱️ 35 mins</span>
+                <span>📍 3.4 km</span>
+                <span>$$$</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-4.jpg" alt="Spice Route">
+              <span class="card-badge">$5 OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Spice Route</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="card-cuisine">Indian • Royal Biryani</p>
+              <div class="card-meta">
+                <span>⏱️ 30 mins</span>
+                <span>📍 2.8 km</span>
+                <span>$$</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-5.jpg" alt="Artisan Bakery">
+              <span class="card-badge">15% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Artisan Bakery</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Bakery • Pastries & Coffee</p>
+              <div class="card-meta">
+                <span>⏱️ 15 mins</span>
+                <span>📍 0.9 km</span>
+                <span>$$</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="restaurants">
+      <div class="container">
+        <h2 class="section-title">Restaurants with Online Delivery</h2>
+        <p class="section-subtitle">Explore restaurants delivering hot and fresh meals</p>
+
+        <div class="restaurants-grid">
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-dominos.jpg" alt="Domino's Pizza">
+              <span class="card-badge">20% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Domino's Pizza</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="card-cuisine">Pizzas, Fast Food</p>
+              <div class="card-meta">
+                <span>⏱️ 25 mins • 1.9 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-burgerhub.jpg" alt="Burger Hub">
+              <span class="card-badge">BUY 1 GET 1</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Burger Hub</h3>
+                <span class="rating">★ 4.6</span>
+              </div>
+              <p class="card-cuisine">Burgers, Fast Food</p>
+              <div class="card-meta">
+                <span>⏱️ 30 mins • 2.4 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-biryani.jpg" alt="Royal Biryani">
+              <span class="card-badge">FLAT $4 OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">The Royal Biryani</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Hyderabadi Biryani, Mughlai</p>
+              <div class="card-meta">
+                <span>⏱️ 35 mins • 3.1 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-tacos.jpg" alt="Taco Fiesta">
+              <span class="card-badge">FREE DELIVERY</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Taco Fiesta</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="card-cuisine">Mexican, Tacos</p>
+              <div class="card-meta">
+                <span>⏱️ 20 mins • 1.5 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-asian.jpg" alt="Dragon Wok">
+              <span class="card-badge">15% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Dragon Wok</h3>
+                <span class="rating">★ 4.6</span>
+              </div>
+              <p class="card-cuisine">Chinese, Noodles</p>
+              <div class="card-meta">
+                <span>⏱️ 30 mins • 2.7 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-dessert.jpg" alt="Sweet Treats">
+              <span class="card-badge">10% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Sweet Treats</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Cakes, Pastries, Shakes</p>
+              <div class="card-meta">
+                <span>⏱️ 15 mins • 1.2 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: #ffffff;">
+      <div class="container">
+        <h2 class="section-title">Why Choose Foodie?</h2>
+        <p class="section-subtitle">We bring the best food experience to you</p>
+
+        <div class="trust-grid">
+          <div class="trust-box">
+            <span style="font-size: 1.8rem;">⚡</span>
+            <h3>Fast Delivery</h3>
+            <p>30-minute delivery to your doorstep.</p>
+          </div>
+          <div class="trust-box">
+            <span style="font-size: 1.8rem;">🍲</span>
+            <h3>Fresh Food</h3>
+            <p>Prepared fresh with quality ingredients.</p>
+          </div>
+          <div class="trust-box">
+            <span style="font-size: 1.8rem;">🛡️</span>
+            <h3>Safe Packaging</h3>
+            <p>Clean, sealed and hygienic packaging.</p>
+          </div>
+          <div class="trust-box">
+            <span style="font-size: 1.8rem;">🏷️</span>
+            <h3>Best Offers</h3>
+            <p>Daily promo codes and discounts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Feedback from regular food lovers</p>
+
+        <div class="testimonials-grid">
+          <div class="testi-card">
+            <span style="color:#f59e0b;">★★★★★</span>
+            <p>"Foodie makes ordering food so easy and quick! The delivery is always on time."</p>
+            <div class="testi-user">
+              <img src="images/avatar-1.jpg" alt="Sarah M.">
+              <div>
+                <strong>Sarah M.</strong>
+                <span>Regular Customer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <span style="color:#f59e0b;">★★★★★</span>
+            <p>"Great selection of restaurants and amazing offers. Highly recommend to all!"</p>
+            <div class="testi-user">
+              <img src="images/avatar-2.jpg" alt="James L.">
+              <div>
+                <strong>James L.</strong>
+                <span>Food Lover</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <span style="color:#f59e0b;">★★★★★</span>
+            <p>"The app is super user-friendly and customer support is fantastic!"</p>
+            <div class="testi-user">
+              <img src="images/avatar-3.jpg" alt="Priya S.">
+              <div>
+                <strong>Priya S.</strong>
+                <span>Verified Buyer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 style="font-size: 1.8rem; margin-bottom: 10px;">Stay in the Loop!</h2>
+            <p style="color: #94a3b8; font-size: 0.9rem;">Sign up for exclusive offers, new arrivals, and food discount coupons.</p>
+          </div>
+          <form class="contact-form" action="#">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your email" required>
+            <button type="submit" class="btn btn-primary" style="margin-top: 5px;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <h3 style="color:#fff; font-size:1.2rem; margin-bottom:10px;">🍔 Foodie</h3>
+        <p style="font-size:0.8rem; line-height:1.5;">Foodie is your online food ordering website connecting you with top restaurants in your city.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <span>About Us</span>
+        <span>Careers</span>
+        <span>Foodie Blog</span>
+        <span>Team</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <span>Contact Us</span>
+        <span>Help Center</span>
+        <span>Delivery Areas</span>
+        <span>FAQs</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Policies</h4>
+        <span>Privacy Policy</span>
+        <span>Terms of Service</span>
+        <span>Cookie Policy</span>
+        <span>Security</span>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <p>&copy; 2026 Foodie. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
